@@ -13,14 +13,12 @@ npm run dev
 
 Open [localhost:4321](http://localhost:4321/) and edit [the welcome post](src/content/blog/welcome.md).
 
-![Contrast homepage with the welcome post and a landscape drawn with sine waves](.github/preview.png)
-
 ## Make it yours
 
 | File | What to change |
 | --- | --- |
 | [astro.config.mjs](astro.config.mjs) | Set the title, author, menu and theme options. |
-| [posts/](posts/ | Replace the example posts with Markdown or MDX. |
+| [posts/](posts/) | Replace the example posts with Markdown or MDX. |
 | [pages/about.astro](pages/about.astro) | Edit the About page or use it as a starting point for another page. |
 | [public/assets/](public/assets/) | Store static files such as the About illustration. |
 
