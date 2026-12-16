@@ -3,8 +3,8 @@ import mdx from "@astrojs/mdx";
 import contrast from "contrast-astro";
 
 export default defineConfig({
-  site: process.env.SITE_URL || "http://localhost:4321",
-  base: process.env.BASE_PATH || "/contrast-astro-demo/",
+  site: process.env.SITE_URL || "/",
+  base: process.env.BASE_PATH || "/",
   srcDir: ".",
   integrations: [
     contrast({

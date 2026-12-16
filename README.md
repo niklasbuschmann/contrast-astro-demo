@@ -7,7 +7,7 @@ This starter builds the [live demo](https://niklasbuschmann.github.io/contrast-a
 Use Node.js 24 and npm.
 
 ```sh
-npm ci
+npm install
 npm run dev
 ```
 
@@ -20,9 +20,8 @@ Open [localhost:4321](http://localhost:4321/) and edit [the welcome post](src/co
 | File | What to change |
 | --- | --- |
 | [astro.config.mjs](astro.config.mjs) | Set the title, author, menu and theme options. |
-| [src/content/blog/](src/content/blog/) | Replace the example posts with Markdown or MDX. |
-| [src/pages/about.astro](src/pages/about.astro) | Edit the About page or use it as a starting point for another page. |
-| [src/components/Hills.astro](src/components/Hills.astro) | See how to use an Astro component in [an MDX post](src/content/blog/sine-waves.mdx). |
+| [posts/](posts/ | Replace the example posts with Markdown or MDX. |
+| [pages/about.astro](pages/about.astro) | Edit the About page or use it as a starting point for another page. |
 | [public/assets/](public/assets/) | Store static files such as the About illustration. |
 
 Run `npm update contrast-astro` to update the theme and commit the updated lockfile.

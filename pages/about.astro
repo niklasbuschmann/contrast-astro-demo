@@ -3,22 +3,12 @@ import Page from "contrast-astro/Page.astro";
 
 const frontmatter = {
   title: "About",
-  description: "A minimal blog theme for Astro.",
-  hero: "/assets/about.svg",
+  hero: "../assets/about.svg?url",
 };
 ---
 <Page {frontmatter}>
+  <h2>About this blog</h2>
   <p>
     This blog was built with <a href="https://astro.build/">{Astro.generator}</a> and the <a href="https://www.npmjs.com/package/contrast-astro">Contrast</a> theme.
-  </p>
-  <h2>Reading</h2>
-  <p>
-    Open the <a href={"/blog"}>archive</a> to browse by date, or use the magnifying glass
-    to search the full text of every post. The sun and moon icons switch between light and dark mode.
-  </p>
-  <h2>Subscribe</h2>
-  <p>
-    Add the <a href={"/rss.xml"}>RSS</a> or <a href={"/feed.xml"}>Atom</a> feed
-    to your reader to follow new posts.
   </p>
 </Page>
