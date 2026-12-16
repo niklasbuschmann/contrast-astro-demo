@@ -10,8 +10,12 @@ export default defineConfig({
     contrast({
       title: "Contrast",
       author: "The editors",
-      description: "Writing on mathematics, statistics, physics, and finance.",
+      description: "Writing on topics.",
       postBase: "/",
+      navigation: [
+        { title: "Archive", url: "/archive/" },
+        { title: "About", url: "/about/" },
+      ],
       external: [
         { title: "Toggle color scheme", action: "toggle" },
         { title: "Subscribe", url: "/rss.xml", icon: "rss" },
